@@ -6,6 +6,7 @@
 
 [视频归档](https://github.com/wyf027/leetcode-solu/tree/media) · [生成脚本](scripts/) · [Python 依赖](requirements.txt)
 
+- [KMP 字符串匹配](project/kmp-demo/) · 逐步构建 LPS 表，观察失配回退和重叠匹配。
 - [lanqiao-national-cpp-b-2010-2026](project/lanqiao-national-cpp-b-2010-2026/)
 - [leetcode-interactive](project/leetcode-interactive/)
 - [maximum-xor-trie](project/maximum-xor-trie/)
